@@ -1,0 +1,11 @@
+{
+  "design": {"width": 360, "height": 800},
+  "targets": [
+    {"name": "jump", "x": 244, "y": 694, "width": 60, "height": 60},
+    {"name": "boost", "x": 296, "y": 714, "width": 56, "height": 56}
+  ],
+  "screens": [
+    {"width": 360, "height": 800, "insets": [20, 0, 34, 0]},
+    {"width": 320, "height": 640}
+  ]
+}
